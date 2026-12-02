@@ -1,0 +1,165 @@
+<section class="contact-section">
+
+  <div class="contact-container">
+
+    <div class="contact-heading">
+      <span class="section-label">GET IN TOUCH</span>
+
+      <h1>
+        LET'S START A
+        <span>CONVERSATION.</span>
+      </h1>
+
+      <p>
+        Have an opportunity, a project, or just want to connect?
+        Feel free to reach out. I'd be happy to hear from you.
+      </p>
+    </div>
+
+    <div class="contact-content">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-info">
+
+        <span class="info-label">CONTACT INFORMATION</span>
+
+        <h2>
+          Let's create something
+          <span>meaningful together.</span>
+        </h2>
+
+        <p class="info-description">
+          I'm open to frontend development opportunities,
+          professional connections and interesting projects.
+        </p>
+
+        <div class="contact-details">
+
+          <a href="mailto:mars95614@gmail.com" class="contact-detail">
+            <div class="detail-icon">✉</div>
+            <div>
+              <span>Email Me</span>
+              <strong>mars95614@gmail.com</strong>
+            </div>
+            <span class="detail-arrow">↗</span>
+          </a>
+
+          <a href="https://wa.me/923273729144"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="contact-detail">
+            <div class="detail-icon">↗</div>
+            <div>
+              <span>WhatsApp</span>
+              <strong>+92 327 3729144</strong>
+            </div>
+            <span class="detail-arrow">↗</span>
+          </a>
+
+        </div>
+
+        <div class="availability">
+          <span class="availability-dot"></span>
+          Available for opportunities
+        </div>
+
+        <div class="contact-bottom">
+          <span>BASED IN KARACHI, PAKISTAN</span>
+          <span>OPEN TO DUBAI OPPORTUNITIES</span>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-form-card">
+
+        <div class="form-heading">
+          <span>HAVE A MESSAGE?</span>
+          <h2>Send me a message.</h2>
+          <p>Fill out the form and choose how you'd like to contact me.</p>
+        </div>
+
+        <form class="contact-form" (submit)="$event.preventDefault()">
+
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="contactName">YOUR NAME</label>
+              <input
+                id="contactName"
+                type="text"
+                placeholder="Enter your name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">YOUR EMAIL</label>
+              <input
+                id="contactEmail"
+                type="email"
+                placeholder="Enter your email"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject">SUBJECT</label>
+            <input
+              id="contactSubject"
+              type="text"
+              placeholder="What is this regarding?"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">YOUR MESSAGE</label>
+            <textarea
+              id="contactMessage"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+
+            <button
+              type="button"
+              class="send-button whatsapp-button"
+              (click)="sendWhatsApp()"
+            >
+              Send via WhatsApp <span>↗</span>
+            </button>
+
+            <button
+              type="button"
+              class="send-button email-button"
+              (click)="sendEmail()"
+            >
+              Send via Email <span>↗</span>
+            </button>
+
+          </div>
+
+          <p class="form-note">
+            Choose either option to continue with your message.
+          </p>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    <div class="contact-footer-line">
+      <span>THANK YOU FOR VISITING</span>
+      <span>LET'S CONNECT ↗</span>
+    </div>
+
+  </div>
+
+</section>

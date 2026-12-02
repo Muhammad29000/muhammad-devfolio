@@ -1,0 +1,396 @@
+
+/* =========================
+   EXPERIENCE SECTION
+========================= */
+
+.experience-section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 70px auto 100px;
+  padding: 30px 0;
+}
+
+
+/* HEADING */
+
+.experience-heading {
+  margin-bottom: 65px;
+  animation: experienceFade 0.8s ease both;
+}
+
+.section-label {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.experience-heading h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(40px, 6vw, 70px);
+  margin: 15px 0;
+  color: var(--dark);
+  letter-spacing: -3px;
+}
+
+.experience-heading h1 span {
+  color: var(--primary);
+}
+
+.experience-heading p {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+
+/* =========================
+   TIMELINE
+========================= */
+
+.journey-container {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 19px;
+  top: 20px;
+  bottom: 40px;
+  width: 1px;
+  background: var(--border);
+}
+
+
+/* =========================
+   JOURNEY ITEM
+========================= */
+
+.journey-item {
+  position: relative;
+  display: flex;
+  gap: 30px;
+  margin-bottom: 35px;
+
+  opacity: 0;
+  animation: cardPopup 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.journey-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.journey-item:nth-child(3) {
+  animation-delay: 0.55s;
+}
+
+.journey-item:nth-child(4) {
+  animation-delay: 0.9s;
+}
+
+
+/* =========================
+   TIMELINE MARKER
+========================= */
+
+.timeline-marker {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  border: 1px solid var(--primary);
+  border-radius: 50%;
+}
+
+.timeline-marker span {
+  width: 9px;
+  height: 9px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+
+/* =========================
+   DARK GREEN CARDS
+========================= */
+
+.journey-card {
+  flex: 1;
+  padding: 30px 32px;
+  background: #174D38;
+  border: 1px solid #286348;
+  border-radius: 12px;
+  color: #FFFFFF;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.journey-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* CARD TOP */
+
+.journey-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.journey-number {
+  color: #B5D5BD;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.journey-date {
+  color: #D5E4D8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+
+/* CARD CONTENT */
+
+.journey-card h2 {
+  font-family: 'Outfit', sans-serif;
+  color: #FFFFFF;
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.journey-card h3 {
+  color: #B5D5BD;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 17px;
+}
+
+.journey-card p {
+  color: #E0EAE2;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+
+/* TECHNOLOGY TAGS */
+
+.journey-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.journey-tags span {
+  padding: 8px 12px;
+  background: #286348;
+  border: 1px solid #477B5D;
+  border-radius: 5px;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+/* PROJECT LINK */
+
+.journey-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 23px;
+  padding-bottom: 5px;
+  color: #FFFFFF;
+  border-bottom: 1px solid #B5D5BD;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  transition: 0.3s ease;
+}
+
+.journey-link:hover {
+  gap: 25px;
+  color: #B5D5BD;
+}
+
+
+/* BOTTOM TEXT */
+
+.journey-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 70px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--text);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   POPUP ANIMATION
+========================= */
+
+@keyframes cardPopup {
+  0% {
+    opacity: 0;
+    transform: translateY(55px) scale(0.94);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.01);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes experienceFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .experience-section {
+    width: 92%;
+  }
+
+  .journey-card {
+    padding: 25px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .experience-section {
+    margin: 40px auto 75px;
+  }
+
+  .experience-heading {
+    margin-bottom: 45px;
+  }
+
+  .experience-heading h1 {
+    letter-spacing: -2px;
+  }
+
+  .journey-item {
+    gap: 17px;
+    margin-bottom: 25px;
+  }
+
+  .timeline-line {
+    left: 15px;
+  }
+
+  .timeline-marker {
+    width: 31px;
+    height: 31px;
+  }
+
+  .timeline-marker span {
+    width: 7px;
+    height: 7px;
+  }
+
+  .journey-card {
+    padding: 20px 17px;
+  }
+
+  .journey-card h2 {
+    font-size: 22px;
+  }
+
+  .journey-card h3 {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .journey-card p {
+    font-size: 12px;
+  }
+
+  .journey-top {
+    margin-bottom: 17px;
+  }
+
+  .journey-number,
+  .journey-date {
+    font-size: 9px;
+  }
+
+  .journey-tags {
+    gap: 7px;
+  }
+
+  .journey-tags span {
+    padding: 7px 9px;
+    font-size: 9px;
+  }
+
+  .journey-bottom {
+    flex-direction: column;
+    line-height: 1.8;
+    margin-top: 45px;
+  }
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-heading,
+  .journey-item {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .journey-card,
+  .journey-link {
+    transition: none;
+  }
+}

@@ -1,1 +1,267 @@
-/* You can add global styles to this file, and also import other style files */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* LIGHT MODE - DEFAULT */
+
+:root {
+  color-scheme: light;
+
+  --bg: #F7F6F0;
+  --surface: #FFFFFF;
+  --primary: #174D38;
+  --dark: #171C19;
+  --text: #555D57;
+  --border: #E8E8DF;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+  color-scheme: dark;
+
+  --bg: #121B17;
+  --surface: #1B2922;
+  --primary: #A5C5AE;
+  --dark: #F3F1E9;
+  --text: #C0C9C1;
+  --border: #34453B;
+}
+
+/* GLOBAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Outfit', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* LIGHT MODE - DEFAULT */
+
+:root {
+  color-scheme: light;
+
+  --bg: #F7F6F0;
+  --surface: #FFFFFF;
+  --primary: #174D38;
+  --dark: #171C19;
+  --text: #555D57;
+  --border: #E8E8DF;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+  color-scheme: dark;
+
+  --bg: #121B17;
+  --surface: #1B2922;
+  --primary: #A5C5AE;
+ --dark: #FFFFFF;
+--text: #F3F1E9;
+  --border: #34453B;
+}
+
+/* GLOBAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Outfit', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* FORCE NAVBAR LINKS VISIBILITY IN DARK MODE */
+body.dark-mode .navbar .nav-links a {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+body.dark-mode .navbar .nav-links a:hover,
+body.dark-mode .navbar .nav-links a.active {
+  color: #A5C5AE !important;
+}
+
+body.dark-mode .navbar .nav-links .nav-number {
+  color: #A5C5AE !important;
+}
+
+body.dark-mode .navbar .nav-links .nav-arrow {
+  color: #A5C5AE !important;
+}
+
+/* DARK MODE NAVBAR FIX */
+body.dark-mode .navbar {
+  background: #101A14 !important;
+  border-color: #34453B !important;
+}
+
+body.dark-mode .navbar .nav-links a:not(.mobile-talk) {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+}
+
+body.dark-mode .navbar .nav-links a:hover,
+body.dark-mode .navbar .nav-links a.active {
+  color: #A5C5AE !important;
+}
+
+body.dark-mode .navbar .nav-number,
+body.dark-mode .navbar .nav-arrow {
+  color: #A5C5AE !important;
+}
+
+body.dark-mode .navbar .nav-btn,
+body.dark-mode .navbar .theme-toggle {
+  color: #FFFFFF !important;
+}
+
+/* DARK MODE - NAVBAR BUTTON */
+body.dark-mode .navbar .nav-btn {
+  background: #263D30 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #A5C5AE !important;
+}
+
+/* DARK MODE - HERO BUTTONS */
+body.dark-mode .hero .primary-btn,
+body.dark-mode .hero .secondary-btn {
+  background: #263D30 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #A5C5AE !important;
+}
+
+/* BUTTON HOVER */
+body.dark-mode .navbar .nav-btn:hover,
+body.dark-mode .hero .primary-btn:hover,
+body.dark-mode .hero .secondary-btn:hover {
+  background: #A5C5AE !important;
+  color: #14251C !important;
+}
+
+/* FLOATING WHATSAPP BUTTON */
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 58px;
+  height: 58px;
+  background: #25D366;
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* WHATSAPP PULSE RING ANIMATION */
+
+.whatsapp-float {
+  animation: whatsappPulse 2s infinite;
+}
+
+@keyframes whatsappPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6),
+                0 5px 18px rgba(0, 0, 0, 0.2);
+  }
+
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0),
+                0 5px 18px rgba(0, 0, 0, 0.2);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0),
+                0 5px 18px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.whatsapp-float svg {
+  width: 34px;
+  height: 34px;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-5px) scale(1.05);
+  background: #1DA851;
+}
+
+@media (max-width: 480px) {
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    right: 18px;
+    bottom: 18px;
+  }
+
+  .whatsapp-float svg {
+    width: 30px;
+    height: 30px;
+  }
+}

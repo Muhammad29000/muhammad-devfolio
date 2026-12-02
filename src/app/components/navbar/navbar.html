@@ -1,0 +1,80 @@
+
+<nav class="navbar">
+
+  <a routerLink="/" class="logo" (click)="closeMenu()">M<span>.</span></a>
+
+  <button
+    class="menu-toggle"
+    (click)="toggleMenu()"
+    [attr.aria-expanded]="isMenuOpen()"
+    aria-label="Toggle navigation menu"
+    type="button">
+    {{ isMenuOpen() ? '✕' : '☰' }}
+  </button>
+
+  <div class="nav-links" [class.open]="isMenuOpen()">
+
+    <div class="sidebar-heading">
+      <span>NAVIGATION</span>
+    </div>
+
+    <a routerLink="/" routerLinkActive="active"
+       [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()">
+      <span class="nav-number">01</span> Home <span class="nav-arrow">↗</span>
+    </a>
+
+    <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">
+      <span class="nav-number">02</span> About <span class="nav-arrow">↗</span>
+    </a>
+
+    <a routerLink="/skills" routerLinkActive="active" (click)="closeMenu()">
+      <span class="nav-number">03</span> Skills <span class="nav-arrow">↗</span>
+    </a>
+
+    <a routerLink="/projects" routerLinkActive="active" (click)="closeMenu()">
+      <span class="nav-number">04</span> Projects <span class="nav-arrow">↗</span>
+    </a>
+
+    <a routerLink="/experience" routerLinkActive="active" (click)="closeMenu()">
+      <span class="nav-number">05</span> Experience <span class="nav-arrow">↗</span>
+    </a>
+
+    <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+      <span class="nav-number">06</span> Contact <span class="nav-arrow">↗</span>
+    </a>
+
+    <a routerLink="/contact" class="mobile-talk" (click)="closeMenu()">
+      Let's Talk <span>↗</span>
+    </a>
+
+    <div class="sidebar-footer">
+      <span>MUHAMMAD ASIF</span>
+      <p>Frontend Developer</p>
+    </div>
+
+  </div>
+
+  <div
+    class="sidebar-overlay"
+    [class.visible]="isMenuOpen()"
+    (click)="closeMenu()">
+  </div>
+
+  <div class="nav-actions">
+
+    <button
+      class="theme-toggle"
+      type="button"
+      (click)="toggleTheme()"
+      [attr.aria-label]="isDarkMode() ? 'Switch to light mode' : 'Switch to dark mode'"
+      [title]="isDarkMode() ? 'Light Mode' : 'Dark Mode'">
+      {{ isDarkMode() ? '☀' : '☾' }}
+    </button>
+
+    <a routerLink="/contact" class="nav-btn">
+      Let's Talk <span>↗</span>
+    </a>
+
+  </div>
+
+</nav>
