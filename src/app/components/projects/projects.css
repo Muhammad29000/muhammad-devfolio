@@ -10,10 +10,7 @@
   padding: 30px 0;
 }
 
-
-/* =========================
-   HEADING
-========================= */
+/* HEADING */
 
 .projects-heading {
   margin-bottom: 55px;
@@ -45,25 +42,32 @@
   line-height: 1.7;
 }
 
-
-/* =========================
-   PROJECT SHOWCASE
-========================= */
+/* PROJECT SHOWCASE */
 
 .project-showcase {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 55px;
   align-items: center;
+  margin-bottom: 100px;
 }
 
+.project-reverse {
+  direction: rtl;
+}
 
-/* =========================
-   PROJECT IMAGE
-========================= */
+.project-reverse > * {
+  direction: ltr;
+}
+
+/* PROJECT IMAGE */
 
 .project-visual {
   animation: projectSlideLeft 0.9s ease both;
+}
+
+.project-info {
+  animation: projectSlideRight 0.9s ease both;
 }
 
 .browser-window {
@@ -119,6 +123,9 @@
   text-align: center;
   font-size: 10px;
   color: #777E76;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 .project-preview-image {
@@ -142,14 +149,7 @@
   letter-spacing: 2px;
 }
 
-
-/* =========================
-   PROJECT INFORMATION
-========================= */
-
-.project-info {
-  animation: projectSlideRight 0.9s ease both;
-}
+/* PROJECT INFORMATION */
 
 .project-meta {
   display: flex;
@@ -202,10 +202,7 @@
   margin-bottom: 23px;
 }
 
-
-/* =========================
-   PROJECT FEATURES
-========================= */
+/* FEATURES */
 
 .project-features {
   display: flex;
@@ -224,10 +221,7 @@
   font-weight: 600;
 }
 
-
-/* =========================
-   TECHNOLOGIES
-========================= */
+/* TECHNOLOGIES */
 
 .tech-label {
   display: block;
@@ -252,10 +246,7 @@
   margin-right: 8px;
 }
 
-
-/* =========================
-   LIVE PROJECT BUTTON
-========================= */
+/* LIVE BUTTON */
 
 .project-actions {
   margin-top: 28px;
@@ -281,16 +272,13 @@
   transform: translateY(-3px);
 }
 
-
-/* =========================
-   BOTTOM TEXT
-========================= */
+/* BOTTOM TEXT */
 
 .projects-bottom {
   display: flex;
   justify-content: space-between;
   gap: 15px;
-  margin-top: 75px;
+  margin-top: 20px;
   padding-top: 20px;
   border-top: 1px solid var(--border);
   color: var(--text);
@@ -299,10 +287,7 @@
   letter-spacing: 1.5px;
 }
 
-
-/* =========================
-   DARK MODE
-========================= */
+/* DARK MODE */
 
 :host-context(body.dark-mode) .browser-window {
   border-color: #34453B;
@@ -335,10 +320,7 @@
   color: #14251C;
 }
 
-
-/* =========================
-   ANIMATIONS
-========================= */
+/* ANIMATIONS */
 
 @keyframes projectFade {
   from {
@@ -376,31 +358,27 @@
   }
 }
 
-
-/* =========================
-   TABLET
-========================= */
+/* TABLET */
 
 @media (max-width: 900px) {
-
   .project-showcase {
     grid-template-columns: 1fr;
     gap: 40px;
+    margin-bottom: 75px;
+  }
+
+  .project-reverse {
+    direction: ltr;
   }
 
   .project-info {
     max-width: 650px;
   }
-
 }
 
-
-/* =========================
-   MOBILE
-========================= */
+/* MOBILE */
 
 @media (max-width: 600px) {
-
   .projects-section {
     width: 92%;
     margin: 40px auto 75px;
@@ -416,6 +394,7 @@
 
   .project-showcase {
     gap: 30px;
+    margin-bottom: 65px;
   }
 
   .browser-top {
@@ -437,18 +416,13 @@
   .projects-bottom {
     flex-direction: column;
     line-height: 1.8;
-    margin-top: 50px;
+    margin-top: 30px;
   }
-
 }
 
-
-/* =========================
-   REDUCED MOTION
-========================= */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
-
   .projects-heading,
   .project-visual,
   .project-info {
@@ -460,5 +434,4 @@
   .project-live-btn {
     transition: none;
   }
-
 }
